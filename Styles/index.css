@@ -1,0 +1,204 @@
+@charset "UTF-8";
+
+* {
+    padding: 0%;
+    margin:  0%;
+
+}
+
+@font-face {
+    font-family: "idroid";
+    src: url("../fontes/idroid.otf") format("opentype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    background-color: rgb(144, 228, 144);
+
+}
+
+/* Início Header */
+
+header {
+    background-image: linear-gradient(to bottom, #4fe44f, #0a300a);
+    color: whitesmoke;
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.479);
+
+}
+
+#cabeçalho {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+#cabeçalho > h1, p {
+    padding: 20px;
+    
+}
+
+#cabeçalho > p {
+    width: 50%;
+    text-align: center;
+
+}
+
+nav > a {
+    text-decoration: none;
+    color: whitesmoke;
+    padding: 10px 10px 0px 10px; 
+
+}
+
+nav > a:hover {
+    background-color: rgba(187, 187, 187, 0.11);
+    
+}
+
+/* Fim Header 
+
+   Início Main
+*/
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+main h1, h2 {
+    font-family: "idroid", 'Times', 'serif';
+    color: #055a05;
+    margin: 20px;
+    
+
+}
+
+.txt {
+    color: rgb(2, 73, 2);
+    text-decoration: none;
+
+}
+
+.txt:hover {
+    text-decoration: underline;
+
+}
+
+.verde {
+    background-image: linear-gradient(to right, rgb(184, 236, 184), rgb(221, 236, 221));
+
+}
+
+#conteudo {
+    max-width: 1000px;
+    background-color: white;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+#conteudo > p {
+    text-indent: 30px;
+    text-align: justify;
+
+}
+
+.imagens img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+
+}
+
+.imagem {
+    display: flex;
+    justify-content: center;
+
+}
+
+#video {
+    background-color: green;
+    width: 100%;
+    
+}
+
+#youtube {
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    padding: 20px;
+
+}
+
+#titulo-extra {
+    background-color: #055a05;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 90%;
+    border-radius: 10px 10px 0px 0px;
+
+}
+
+#titulo-extra > h3 {
+    padding: 10px;
+    color: whitesmoke;
+
+}
+
+aside {
+    width: 90%;
+    background-color: #cef1ce;
+    margin: 0px auto 0px auto;
+    text-align: justify;
+    border-radius: 0px 0px 10px 10px;
+}
+
+aside > p {
+    text-indent: 30px;
+    padding: 10px;
+
+}
+
+#doces > ul {
+    list-style-position: inside;
+    list-style-type: '\1F5F8';
+    columns: 2;
+    margin: 10px;
+
+}
+
+
+/* 
+    Fim Main
+
+    Início Footer
+
+*/
+
+footer {
+    background-color: #0a300a;
+    text-align: center;
+    color: whitesmoke;
+    font-size: 0.8em;
+
+}
+
+footer > p {
+    padding: 5px;
+
+}
+
+.especial {
+    color: #4fe44f;
+
+}
+
+/* Fim Footer */
